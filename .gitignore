@@ -1,0 +1,39 @@
+# Arquivos de sistema
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ambiente virtual
+venv/
+env/
+ENV/
+
+# Cache de modelos
+.cache/
+*.cache
+
+# Logs
+logs/*.log
+*.log
+
+# Output temporário
+output/*.png
+output/*.jpg
+!output/samples/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Configuração local
+.env
+.env.local
+
+# Dados temporários
+temp/
+tmp/
