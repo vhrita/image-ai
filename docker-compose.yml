@@ -1,0 +1,22 @@
+services:
+  image-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./output:/app/output
+      - ./logs:/app/logs
+    environment:
+      - AI_IMAGE_DEBUG=true
+      - AI_IMAGE_HOST=0.0.0.0
+      - AI_IMAGE_PORT=8000
+      - AI_IMAGE_MAX_WORKERS=2
+      - AI_IMAGE_LOG_LEVEL=INFO
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5

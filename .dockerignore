@@ -1,0 +1,61 @@
+# Git
+.git
+.gitignore
+.github
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Output and logs
+output/*
+logs/*
+.cache/
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Editor configs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Documentation and CI files
+README.md
+CONTRIBUTING.md
+SECURITY.md
+LICENSE
+*.md
+
+# Local environment files
+.env
+.env.*
+
+# Tests
+tests/
+
+# Legacy code
+legacy/
